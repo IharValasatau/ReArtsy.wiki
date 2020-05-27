@@ -16,6 +16,4 @@ ReArtsy - это проект по моделированию в Revit живо�
 ### 6. [Требования к модели Revit](https://github.com/IharValasatau/ReArtsy/wiki/6.-%D0%A2%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%BA-%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D0%B8-Revit-(RVT))
 ### 7. [Известные проблемы ReArtsy](https://github.com/IharValasatau/ReArtsy/wiki/7.-%D0%98%D0%B7%D0%B2%D0%B5%D1%81%D1%82%D0%BD%D1%8B%D0%B5-%D0%BF%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D1%8B-ReArtsy)
 
-![ReArtsy - Вид модели 2](https://lh3.googleusercontent.com/WB5dnSw6nwaHXbrPQvOlGazM61JIGdI1EUenXOWHt8ZHU36-cd_I6B7jmzhX2vbXtBGEDEhlth96nUrwe6CmapfUMESjoaEo5FdEBBqUlBpv_l92XwjxfEuu8t38O_4SBjb9UolLKsDqm3YVb1Q3oHxFswpws4c9bC0-W3-aKOkzI30nZv1TR9PmYROzOHx3h51hfzf8GrnRu6NyviVZHgzEauYiWOKKc363DvqjmmUQLW5L6d7PXrqzvPHwvovTyvy7Yn4yBM2Ea-n_wx5n-iLpNjMjII53rGJ4O4VYVZt5tAlr5rix0BP59C55Y9oq_fVlms_h-mkeAplf-8Myy3ZR7wTSYbcMWlUO-BlJuandp6wBhcvT1d3Spl5u6gW0Y2U1c1-SLvMhkDhm1QagdXf5OQJIunlrXiK8u4IDVrRTpDFbKd7a7E4Itdr6aQ3-oAVLVQ3vL9w_SnUVaUI2rSvekn1yWY6c0jioUsl5wLjZ15Gnabxn-B9E1kxqaZigcCVb-w-InOjHdeiXl-S8e9tRA6F2AXaKkDLg43Cc1Xn1Zjb_QUKtHcBq1SYPZYaHPpAo_NMq6QYoTaHJRbSXrU2j7A44Vye39n5oFLY6Ql50UhwIA6RX_4M4SQn-Tid4foDIxjqGJyo2AJ6Nkhbz3AabHkvhKFGDxhbbcjPvZ73yYuQW9rswwFTkwmKcCQ=w1591-h865-no?authuser=0)
-
 ## [Скриншоты](https://photos.app.goo.gl/zkgmM6VCdnfs4ATLA)
