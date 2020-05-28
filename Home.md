@@ -5,7 +5,7 @@ ReArtsy - это проект по моделированию в Revit живо�
 ## Цель разработки
 Скрипт разработан для автоматизации моделирования художественных произведений (картин) и получения данных по ним из внешних баз данных через WEB API; для демонстрации возможностей работы Dynamo Revit c WEB API, на примере сайта [www.artsy.net](https://www.artsy.net/).
 
-### 1. [Определения](https://github.com/IharValasatau/ReArtsy/wiki/2.-%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%BD%D1%8B%D0%B5-%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F)
+### 1. [Определения](https://github.com/IharValasatau/ReArtsy/wiki/1.-%D0%9E%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F)
 ### 2. [Системные требования](https://github.com/IharValasatau/ReArtsy/wiki/2.-%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%BD%D1%8B%D0%B5-%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F)
 ### 3. [Принцип работы и перечень скриптов](https://github.com/IharValasatau/ReArtsy/wiki/3.-%D0%9F%D1%80%D0%B8%D0%BD%D1%86%D0%B8%D0%BF-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B-%D0%B8-%D0%BF%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C-%D1%81%D0%BA%D1%80%D0%B8%D0%BF%D1%82%D0%BE%D0%B2)
 ### 3.[0 ReArtsy Добавить общие параметры.dyn](https://github.com/IharValasatau/ReArtsy/wiki/3.0-ReArtsy-%D0%94%D0%BE%D0%B1%D0%B0%D0%B2%D0%B8%D1%82%D1%8C-%D0%BE%D0%B1%D1%89%D0%B8%D0%B5-%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D1%8B.dyn)
